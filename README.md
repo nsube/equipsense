@@ -154,7 +154,7 @@ The app expects the trained model files in `models/` with the names listed below
 
 ## Required Model Files
 
-The `models/` folder is not committed to this repository. Running `pump_predictive_maintenance.ipynb` generates all of the files below.
+Running `pump_predictive_maintenance.ipynb` regenerates all of the files below.
 
 The `models/` folder should contain:
 
@@ -207,7 +207,7 @@ Held-out test split from the training notebook (3,067 clips; full breakdown in t
 
 ## Dataset
 
-The audio comes from the public [MIMII dataset](https://zenodo.org/records/3384388): pumps `pump1/id_00`, `pump3/id_02`, and `pump3/id_04`, as 5-second 16 kHz `.wav` clips. The audio is not included in this repository; place it under `dataset/` to use the in-app evaluation.
+The audio comes from the public [MIMII dataset](https://zenodo.org/records/3384388): pumps `pump1/id_00`, `pump3/id_02`, and `pump3/id_04`, as 5-second 16 kHz `.wav` clips. A labelled subset is included under `dataset/` for the in-app evaluation.
 
 ## Team
 
