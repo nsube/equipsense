@@ -207,7 +207,7 @@ Held-out test split from the training notebook (3,067 clips; full breakdown in t
 
 ## Dataset
 
-The audio comes from the public [MIMII dataset](https://zenodo.org/records/3384388): pumps `pump1/id_00`, `pump3/id_02`, and `pump3/id_04`, as 5-second 16 kHz `.wav` clips. A labelled subset is included under `dataset/` for the in-app evaluation.
+The audio comes from the public [MIMII dataset](https://zenodo.org/records/3384388): pumps `pump1/id_00`, `pump3/id_02`, and `pump3/id_04`, as 5-second 16 kHz `.wav` clips. The labelled subset used for the in-app evaluation comes from the same MIMII release.
 
 ## Team
 
